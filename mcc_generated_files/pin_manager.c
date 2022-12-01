@@ -69,7 +69,7 @@ void PIN_MANAGER_Initialize(void)
     TRISE = 0x07;
     TRISA = 0xFF;
     TRISB = 0xFC;
-    TRISC = 0x18;
+    TRISC = 0x00;
     TRISD = 0xFC;
 
     /**
